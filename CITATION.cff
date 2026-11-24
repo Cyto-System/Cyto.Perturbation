@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Cyto.Perturbation (RELAY), its pretrained checkpoints, or the WG-BAcc / MSE decomposition evaluation tools in your research, please cite this work."
+title: "Transferring Dense Response Contrasts to Distinguish Unseen Perturbations"
+type: software
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-11-20"
+repository-code: "https://github.com/Cyto-System/Cyto.Perturbation"
+repository-artifact: "https://huggingface.co/KassdinZheng/Cyto.Perturbation"
+keywords:
+  - single-cell perturbation prediction
+  - Perturb-seq
+  - knowledge kernel
+  - response contrast transfer
+  - PerturbQA
+  - GeneTAK
+  - Tahoe-100M
+  - RELAY
+  - Cyto.Perturbation
+authors:
+  - name: "Cyto.Perturbation Team"
+    affiliation: "BGI Genomics / BGI Research and Zhongguancun Academy"

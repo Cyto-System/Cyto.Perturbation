@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local data, downloaded checkpoints, and reproduction outputs
+data/
+weights/
+checkpoints/
+repro_outputs/
+outputs/
+*.h5ad
+*.csv.gz
+*.zip
+
+# Secrets & OS metadata
+.env
+.env.*
+.DS_Store
+._*
+Thumbs.db
