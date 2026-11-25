@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cyto_banner_zh_dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/cyto_banner_zh_light.svg">
-    <img alt="Cyto.Perturbation — 华大基因 · 北京中关村学院" src="assets/cyto_banner_zh_light.svg" width="84%">
+    <img alt="Cyto.Perturbation — 华大研究院 · 北京中关村学院" src="assets/cyto_banner_zh_light.svg" width="84%">
   </picture>
 </p>
 
@@ -24,12 +24,12 @@
 </p>
 
 <p align="center">
-  <strong>华大基因 · 北京中关村学院联合研发</strong><br>
+  <strong>华大研究院 · 北京中关村学院联合研发</strong><br>
   <sub>虚拟细胞模型家族 <strong>Cyto</strong> 的扰动预测模块</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Cyto-System/Cyto.Perturbation"><img src="https://img.shields.io/badge/%E7%A0%94%E5%8F%91%E6%9C%BA%E6%9E%84-%E5%8D%8E%E5%A4%A7%E5%9F%BA%E5%9B%A0%20%7C%20%E5%8C%97%E4%BA%AC%E4%B8%AD%E5%85%B3%E6%9D%91%E5%AD%A6%E9%99%A2-2f7d68.svg" alt="华大基因 | 北京中关村学院"></a>
+  <a href="https://github.com/Cyto-System/Cyto.Perturbation"><img src="https://img.shields.io/badge/%E7%A0%94%E5%8F%91%E6%9C%BA%E6%9E%84-%E5%8D%8E%E5%A4%A7%E7%A0%94%E7%A9%B6%E9%99%A2%20%7C%20%E5%8C%97%E4%BA%AC%E4%B8%AD%E5%85%B3%E6%9D%91%E5%AD%A6%E9%99%A2-2f7d68.svg" alt="华大研究院 | 北京中关村学院"></a>
   <a href="https://huggingface.co/KassdinZheng/Cyto.Perturbation"><img src="https://img.shields.io/badge/HuggingFace-KassdinZheng%2FCyto.Perturbation-yellow.svg" alt="Hugging Face 权重"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/%E4%BB%A3%E7%A0%81%E5%8D%8F%E8%AE%AE-Apache--2.0-blue.svg" alt="Apache-2.0"></a>
   <a href="MODEL_LICENSE.md"><img src="https://img.shields.io/badge/%E6%9D%83%E9%87%8D%E5%8D%8F%E8%AE%AE-CC%20BY--NC%204.0-lightgrey.svg" alt="CC BY-NC 4.0"></a>
@@ -41,7 +41,7 @@
 
 ## 项目简介
 
-**Cyto.Perturbation / RELAY** 是由**华大基因**与**北京中关村学院**联合研发的 **Cyto** 虚拟细胞模型家族中的扰动预测模块。该方法不依赖大语言模型、仅需纯 CPU 即可秒级运行，面向**未见遗传敲低与未见小分子化合物扰动**输出校准后的差异表达判定 DE、上下调方向判定 DIR、联合三分类结果 `non_de` / `down` / `up` 以及全转录组连续响应谱。
+**Cyto.Perturbation / RELAY** 是由**华大研究院**与**北京中关村学院**联合研发的 **Cyto** 虚拟细胞模型家族中的扰动预测模块。该方法不依赖大语言模型、仅需纯 CPU 即可秒级运行，面向**未见遗传敲低与未见小分子化合物扰动**输出校准后的差异表达判定 DE、上下调方向判定 DIR、联合三分类结果 `non_de` / `down` / `up` 以及全转录组连续响应谱。
 
 <table>
   <tr>
@@ -301,7 +301,7 @@ Cyto.Perturbation/
 ## 研发机构
 
 **Cyto.Perturbation / RELAY** 由以下机构联合研发：
-- **华大基因**
+- **华大研究院**
 - **北京中关村学院**
 
 ---
@@ -326,6 +326,6 @@ Cyto.Perturbation/
   title   = {Transferring Dense Response Contrasts to Distinguish Unseen Perturbations},
   author  = {{Cyto.Perturbation Team}},
   year    = {2026},
-  note    = {BGI Genomics / BGI Research and Zhongguancun Academy}
+  note    = {BGI Research and Zhongguancun Academy}
 }
 ```

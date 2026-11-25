@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cyto_banner_dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/cyto_banner_light.svg">
-    <img alt="Cyto.Perturbation (RELAY) — BGI Genomics & Zhongguancun Academy" src="assets/cyto_banner_light.svg" width="84%">
+    <img alt="Cyto.Perturbation (RELAY) — BGI Research & Zhongguancun Academy" src="assets/cyto_banner_light.svg" width="84%">
   </picture>
 </p>
 
@@ -24,12 +24,12 @@
 </p>
 
 <p align="center">
-  <strong>Jointly developed by BGI Genomics / BGI Research &amp; Zhongguancun Academy</strong><br>
+  <strong>Jointly developed by BGI Research &amp; Zhongguancun Academy</strong><br>
   <sub>Perturbation-Prediction Module of the <strong>Cyto</strong> Virtual Cell Model Family</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Cyto-System/Cyto.Perturbation"><img src="https://img.shields.io/badge/Institution-BGI%20Genomics%20%7C%20Zhongguancun%20Academy-2f7d68.svg" alt="BGI Genomics | Zhongguancun Academy"></a>
+  <a href="https://github.com/Cyto-System/Cyto.Perturbation"><img src="https://img.shields.io/badge/Institution-BGI%20Research%20%7C%20Zhongguancun%20Academy-2f7d68.svg" alt="BGI Research | Zhongguancun Academy"></a>
   <a href="https://huggingface.co/KassdinZheng/Cyto.Perturbation"><img src="https://img.shields.io/badge/HuggingFace-KassdinZheng%2FCyto.Perturbation-yellow.svg" alt="Hugging Face Weights"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Code%20License-Apache--2.0-blue.svg" alt="Apache-2.0"></a>
   <a href="MODEL_LICENSE.md"><img src="https://img.shields.io/badge/Weights%20License-CC%20BY--NC%204.0-lightgrey.svg" alt="CC BY-NC 4.0"></a>
@@ -41,7 +41,7 @@
 
 ## Overview
 
-**Cyto.Perturbation (RELAY)** is the perturbation-prediction module of the **Cyto** virtual cell model family, jointly developed by **BGI Genomics / BGI Research** and **Zhongguancun Academy**. It predicts differential expression (**DE**), direction of change (**DIR**), joint three-class calls (**`non_de` / `down` / `up`**), and full-transcriptome continuous response profiles for **unseen genetic knockdowns and small-molecule compounds** — **without a language model** and running entirely on **CPU**.
+**Cyto.Perturbation (RELAY)** is the perturbation-prediction module of the **Cyto** virtual cell model family, jointly developed by **BGI Research** and **Zhongguancun Academy**. It predicts differential expression (**DE**), direction of change (**DIR**), joint three-class calls (**`non_de` / `down` / `up`**), and full-transcriptome continuous response profiles for **unseen genetic knockdowns and small-molecule compounds** — **without a language model** and running entirely on **CPU**.
 
 <table>
   <tr>
@@ -301,7 +301,7 @@ Cyto.Perturbation/
 ## Institutions
 
 **Cyto.Perturbation (RELAY)** is jointly developed by:
-- **BGI Genomics / BGI Research**
+- **BGI Research**
 - **Zhongguancun Academy**
 
 ---
@@ -326,6 +326,6 @@ If you use **Cyto.Perturbation (RELAY)**, our checkpoints, or our WG-BAcc / MSE 
   title   = {Transferring Dense Response Contrasts to Distinguish Unseen Perturbations},
   author  = {{Cyto.Perturbation Team}},
   year    = {2026},
-  note    = {BGI Genomics / BGI Research and Zhongguancun Academy}
+  note    = {BGI Research and Zhongguancun Academy}
 }
 ```
