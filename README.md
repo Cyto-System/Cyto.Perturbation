@@ -25,7 +25,7 @@
 
 <p align="center">
   <strong>Jointly developed by BGI Research &amp; Zhongguancun Academy</strong><br>
-  <sub>Perturbation-Prediction Module of the <strong>Cyto</strong> Virtual Cell Model Family</sub>
+  <sub>Perturbation-Prediction Module of the <strong>Cyto</strong> Spatiotemporal Cell Model Family</sub>
 </p>
 
 <p align="center">
@@ -41,7 +41,7 @@
 
 ## Overview
 
-**Cyto.Perturbation (RELAY)** is the perturbation-prediction module of the **Cyto** virtual cell model family, jointly developed by **BGI Research** and **Zhongguancun Academy**. It predicts differential expression (**DE**), direction of change (**DIR**), joint three-class calls (**`non_de` / `down` / `up`**), and full-transcriptome continuous response profiles for **unseen genetic knockdowns and small-molecule compounds** — **without a language model** and running entirely on **CPU**.
+**Cyto.Perturbation (RELAY)** is the perturbation-prediction module of the **Cyto** spatiotemporal cell model family, jointly developed by **BGI Research** and **Zhongguancun Academy**. It predicts differential expression (**DE**), direction of change (**DIR**), joint three-class calls (**`non_de` / `down` / `up`**), and full-transcriptome continuous response profiles for **unseen genetic knockdowns and small-molecule compounds** — **without a language model** and running entirely on **CPU**.
 
 <table>
   <tr>

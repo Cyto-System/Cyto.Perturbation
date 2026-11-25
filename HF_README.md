@@ -13,7 +13,7 @@ tags:
 
 # Cyto.Perturbation (RELAY) — Pretrained Frozen Checkpoints
 
-> **Jointly developed by BGI Research & Zhongguancun Academy** — Perturbation-prediction module of the **Cyto** virtual cell model family.
+> **Jointly developed by BGI Research & Zhongguancun Academy** — Perturbation-prediction module of the **Cyto** spatiotemporal cell model family.
 > **Official GitHub Code & Reproduction Repository**: [Cyto-System/Cyto.Perturbation](https://github.com/Cyto-System/Cyto.Perturbation)
 
 This repository hosts the official **compact `float32`** frozen checkpoints for **RELAY** (*Cyto.Perturbation*), a lightweight, LLM-free method that anchors on training gene means, transfers dense signed and magnitude contrasts over a five-source biological knowledge kernel, and maps them to calibrated differential-expression (DE) and direction-of-change (DIR) decisions on CPU.
