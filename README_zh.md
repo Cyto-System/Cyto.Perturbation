@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <strong>面向未见扰动判别的稠密响应对比迁移方法</strong>
+  <strong><a href="https://arxiv.org/abs/2611.37414">面向未见扰动判别的稠密响应对比迁移方法（arXiv:2611.37414）</a></strong>
 </p>
 
 <p align="center">
@@ -29,6 +29,8 @@
 </p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2611.37414"><img src="https://img.shields.io/badge/arXiv-2611.37414-b31b1b.svg" alt="arXiv:2611.37414"></a>
+  <a href="https://cyto-system.github.io/#model-perturbation"><img src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-cyto--system.github.io-059669.svg" alt="项目官网"></a>
   <a href="https://github.com/Cyto-System/Cyto.Perturbation"><img src="https://img.shields.io/badge/%E7%A0%94%E5%8F%91%E6%9C%BA%E6%9E%84-%E5%8C%97%E4%BA%AC%E4%B8%AD%E5%85%B3%E6%9D%91%E5%AD%A6%E9%99%A2%20%7C%20%E5%8D%8E%E5%A4%A7%E7%A0%94%E7%A9%B6%E9%99%A2-2f7d68.svg" alt="北京中关村学院 | 华大研究院"></a>
   <a href="https://huggingface.co/KassdinZheng/Cyto.Perturbation"><img src="https://img.shields.io/badge/HuggingFace-KassdinZheng%2FCyto.Perturbation-yellow.svg" alt="Hugging Face 权重"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/%E4%BB%A3%E7%A0%81%E5%8D%8F%E8%AE%AE-Apache--2.0-blue.svg" alt="Apache-2.0"></a>
@@ -319,13 +321,19 @@ Cyto.Perturbation/
 
 ## 引用方式
 
+论文链接：[Transferring Dense Response Contrasts to Distinguish Unseen Perturbations](https://arxiv.org/abs/2611.37414)（[arXiv:2611.37414](https://arxiv.org/abs/2611.37414) · [PDF](https://arxiv.org/pdf/2611.37414)）。
+
 如果 **Cyto.Perturbation / RELAY** 的代码、预训练权重或评测工具对您的研究有所帮助，欢迎引用：
 
 ```bibtex
-@article{cyto2026relay,
-  title   = {Transferring Dense Response Contrasts to Distinguish Unseen Perturbations},
-  author  = {{Cyto.Perturbation Team}},
-  year    = {2026},
-  note    = {Beijing Zhongguancun Academy and BGI Research}
+@article{zheng2026transferring,
+  title         = {Transferring Dense Response Contrasts to Distinguish Unseen Perturbations},
+  author        = {Haoran Zheng and Sheng Yin and Yunlong Bie and Qiuyi Li and Yuan He and Yong Zhang and Yan Gao and Ziqing Deng and Tao Qin and Yuxiang Li and Haiguang Liu and Qijin Yin and Shaoshuai Li},
+  journal       = {arXiv preprint arXiv:2611.37414},
+  year          = {2026},
+  eprint        = {2611.37414},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2611.37414}
 }
 ```

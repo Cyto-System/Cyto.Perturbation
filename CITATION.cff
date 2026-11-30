@@ -4,9 +4,14 @@ title: "Transferring Dense Response Contrasts to Distinguish Unseen Perturbation
 type: software
 license: Apache-2.0
 version: "1.0.0"
-date-released: "2026-11-20"
+date-released: "2026-11-27"
+url: "https://arxiv.org/abs/2611.37414"
 repository-code: "https://github.com/Cyto-System/Cyto.Perturbation"
 repository-artifact: "https://huggingface.co/KassdinZheng/Cyto.Perturbation"
+identifiers:
+  - type: other
+    value: "arXiv:2611.37414"
+    description: "The arXiv preprint of the paper"
 keywords:
   - single-cell perturbation prediction
   - Perturb-seq
@@ -18,5 +23,67 @@ keywords:
   - RELAY
   - Cyto.Perturbation
 authors:
-  - name: "Cyto.Perturbation Team"
-    affiliation: "BGI Research and Zhongguancun Academy"
+  - family-names: "Zheng"
+    given-names: "Haoran"
+  - family-names: "Yin"
+    given-names: "Sheng"
+  - family-names: "Bie"
+    given-names: "Yunlong"
+  - family-names: "Li"
+    given-names: "Qiuyi"
+  - family-names: "He"
+    given-names: "Yuan"
+  - family-names: "Zhang"
+    given-names: "Yong"
+  - family-names: "Gao"
+    given-names: "Yan"
+  - family-names: "Deng"
+    given-names: "Ziqing"
+  - family-names: "Qin"
+    given-names: "Tao"
+  - family-names: "Li"
+    given-names: "Yuxiang"
+  - family-names: "Liu"
+    given-names: "Haiguang"
+  - family-names: "Yin"
+    given-names: "Qijin"
+  - family-names: "Li"
+    given-names: "Shaoshuai"
+preferred-citation:
+  type: article
+  title: "Transferring Dense Response Contrasts to Distinguish Unseen Perturbations"
+  authors:
+    - family-names: "Zheng"
+      given-names: "Haoran"
+    - family-names: "Yin"
+      given-names: "Sheng"
+    - family-names: "Bie"
+      given-names: "Yunlong"
+    - family-names: "Li"
+      given-names: "Qiuyi"
+    - family-names: "He"
+      given-names: "Yuan"
+    - family-names: "Zhang"
+      given-names: "Yong"
+    - family-names: "Gao"
+      given-names: "Yan"
+    - family-names: "Deng"
+      given-names: "Ziqing"
+    - family-names: "Qin"
+      given-names: "Tao"
+    - family-names: "Li"
+      given-names: "Yuxiang"
+    - family-names: "Liu"
+      given-names: "Haiguang"
+    - family-names: "Yin"
+      given-names: "Qijin"
+    - family-names: "Li"
+      given-names: "Shaoshuai"
+  year: 2026
+  month: 11
+  journal: "arXiv preprint arXiv:2611.37414"
+  url: "https://arxiv.org/abs/2611.37414"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.37414"
+      description: "The arXiv preprint of the paper"

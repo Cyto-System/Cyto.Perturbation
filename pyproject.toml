@@ -55,6 +55,8 @@ dev = [
 [project.urls]
 Homepage = "https://github.com/Cyto-System/Cyto.Perturbation"
 Repository = "https://github.com/Cyto-System/Cyto.Perturbation"
+Paper = "https://arxiv.org/abs/2611.37414"
+Website = "https://cyto-system.github.io/#model-perturbation"
 Weights = "https://huggingface.co/KassdinZheng/Cyto.Perturbation"
 
 [project.scripts]

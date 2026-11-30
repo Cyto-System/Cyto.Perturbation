@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <strong>Transferring Dense Response Contrasts to Distinguish Unseen Perturbations</strong>
+  <strong><a href="https://arxiv.org/abs/2611.37414">Transferring Dense Response Contrasts to Distinguish Unseen Perturbations</a></strong>
 </p>
 
 <p align="center">
@@ -29,6 +29,8 @@
 </p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2611.37414"><img src="https://img.shields.io/badge/arXiv-2611.37414-b31b1b.svg" alt="arXiv:2611.37414"></a>
+  <a href="https://cyto-system.github.io/#model-perturbation"><img src="https://img.shields.io/badge/Website-cyto--system.github.io-059669.svg" alt="Project Website"></a>
   <a href="https://github.com/Cyto-System/Cyto.Perturbation"><img src="https://img.shields.io/badge/Institution-Beijing%20Zhongguancun%20Academy%20%7C%20BGI%20Research-2f7d68.svg" alt="Beijing Zhongguancun Academy | BGI Research"></a>
   <a href="https://huggingface.co/KassdinZheng/Cyto.Perturbation"><img src="https://img.shields.io/badge/HuggingFace-KassdinZheng%2FCyto.Perturbation-yellow.svg" alt="Hugging Face Weights"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Code%20License-Apache--2.0-blue.svg" alt="Apache-2.0"></a>
@@ -319,13 +321,19 @@ Cyto.Perturbation/
 
 ## Citation
 
+Paper: [Transferring Dense Response Contrasts to Distinguish Unseen Perturbations](https://arxiv.org/abs/2611.37414) ([arXiv:2611.37414](https://arxiv.org/abs/2611.37414) · [PDF](https://arxiv.org/pdf/2611.37414)).
+
 If you use **Cyto.Perturbation (RELAY)**, our checkpoints, or our WG-BAcc / MSE decomposition evaluation tools in your research, please cite:
 
 ```bibtex
-@article{cyto2026relay,
-  title   = {Transferring Dense Response Contrasts to Distinguish Unseen Perturbations},
-  author  = {{Cyto.Perturbation Team}},
-  year    = {2026},
-  note    = {Beijing Zhongguancun Academy and BGI Research}
+@article{zheng2026transferring,
+  title         = {Transferring Dense Response Contrasts to Distinguish Unseen Perturbations},
+  author        = {Haoran Zheng and Sheng Yin and Yunlong Bie and Qiuyi Li and Yuan He and Yong Zhang and Yan Gao and Ziqing Deng and Tao Qin and Yuxiang Li and Haiguang Liu and Qijin Yin and Shaoshuai Li},
+  journal       = {arXiv preprint arXiv:2611.37414},
+  year          = {2026},
+  eprint        = {2611.37414},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2611.37414}
 }
 ```

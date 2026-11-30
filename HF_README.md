@@ -14,6 +14,7 @@ tags:
 # Cyto.Perturbation (RELAY) — Pretrained Frozen Checkpoints
 
 > **Jointly developed by Beijing Zhongguancun Academy & BGI Research** — Perturbation-prediction module of the **Cyto** spatiotemporal cell model family.
+> **Paper (arXiv)**: [Transferring Dense Response Contrasts to Distinguish Unseen Perturbations (arXiv:2611.37414)](https://arxiv.org/abs/2611.37414)
 > **Official GitHub Code & Reproduction Repository**: [Cyto-System/Cyto.Perturbation](https://github.com/Cyto-System/Cyto.Perturbation)
 
 This repository hosts the official **compact `float32`** frozen checkpoints for **RELAY** (*Cyto.Perturbation*), a lightweight, LLM-free method that anchors on training gene means, transfers dense signed and magnitude contrasts over a five-source biological knowledge kernel, and maps them to calibrated differential-expression (DE) and direction-of-change (DIR) decisions on CPU.
@@ -90,3 +91,18 @@ Sealed test reference predictions and gold labels are **excluded** from this rep
 ## License & Upstream Attribution
 
 Model weights are released under **CC BY-NC 4.0** (see [`MODEL_LICENSE.md`](./MODEL_LICENSE.md)). Raw third-party datasets and knowledge-graph archives are not redistributed here; upstream sources include PerturbQA (`10.5281/zenodo.14915312`), Replogle et al. (2022), Nadig et al. (2025, `10.6084/m9.figshare.29498366.v1`), Tahoe-100M (Zhang et al., 2025), and GeneTAK / VCWorld (Wei et al., 2026).
+
+## Citation
+
+```bibtex
+@article{zheng2026transferring,
+  title         = {Transferring Dense Response Contrasts to Distinguish Unseen Perturbations},
+  author        = {Haoran Zheng and Sheng Yin and Yunlong Bie and Qiuyi Li and Yuan He and Yong Zhang and Yan Gao and Ziqing Deng and Tao Qin and Yuxiang Li and Haiguang Liu and Qijin Yin and Shaoshuai Li},
+  journal       = {arXiv preprint arXiv:2611.37414},
+  year          = {2026},
+  eprint        = {2611.37414},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2611.37414}
+}
+```
